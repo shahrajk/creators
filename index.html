@@ -61,10 +61,10 @@
           <div class="scene"></div>
           <div class="ticket-body">
             <h2>Reel creator</h2>
-            <p class="lead">Paid for each approved reel</p>
+            <p class="lead">₹500 to ₹5,000 per approved reel</p>
             <ol>
               <li>Apply with a few reels you've made.</li>
-              <li>We agree on the idea and the amount before you start.</li>
+              <li>We agree on the idea and the amount before you start. Better reels earn more.</li>
               <li>You make the reel and send it for review.</li>
               <li>Once it's approved, you get paid.</li>
             </ol>
@@ -145,9 +145,10 @@
         <fieldset class="extra" data-role="reel">
           <legend>Your reels</legend>
           <div class="grid">
+            <!-- The Sheet script requires a rate, so the advertised range is sent with each application. -->
+            <input type="hidden" name="rate" value="₹500 to ₹5,000 (advertised)">
             <div class="field full"><label for="samples">Links to 2 or 3 reels you've made</label><textarea id="samples" name="samples" rows="3" maxlength="1500" autocapitalize="none" required></textarea></div>
-            <div class="field"><label for="niche">What you usually make</label><input id="niche" name="niche" maxlength="200" placeholder="Comedy, food, city life…" required></div>
-            <div class="field"><label for="rate">Your rate per reel, with currency</label><input id="rate" name="rate" maxlength="100" required></div>
+            <div class="field full"><label for="niche">What you usually make</label><input id="niche" name="niche" maxlength="200" placeholder="Comedy, food, city life…" required></div>
           </div>
         </fieldset>
 
