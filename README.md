@@ -23,6 +23,8 @@ Push these files to a public repository, then open **Settings > Pages** and depl
 
 The social preview image address in `index.html` assumes the site is at `https://shahrajk.github.io/creators/`. Change `og:image` if the address is different.
 
+When you change `styles.css`, raise the number in `styles.css?v=2` in `index.html` so returning visitors get the new version.
+
 ## Links to share
 
 - Both roles: the site address
